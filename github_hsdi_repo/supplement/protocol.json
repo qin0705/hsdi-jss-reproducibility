@@ -1,0 +1,81 @@
+{
+  "protocol": "hsdi_supplement_v1",
+  "mode": "run",
+  "datasets": [
+    "AdvDroidZero-MaF",
+    "AdvDroidZero-Drebin",
+    "AdvDroidZero-Drebin-Api",
+    "BagAmmo-MaF",
+    "BagAmmo-MaF-Api",
+    "BagAmmo-MaP",
+    "BagAmmo-MaP-Api",
+    "HIV-CW-MaF",
+    "HIV-CW-MaF-Api",
+    "HIV-CW-MaP",
+    "HIV-CW-MaP-Api",
+    "HIV-JSMA-MaF",
+    "HIV-JSMA-MaF-Api",
+    "HIV-JSMA-MaP",
+    "HIV-JSMA-MaP-Api"
+  ],
+  "formal_root": "/autodl-fs/data/hagde_mtlt_cada/results/hsdi_finish_formal_v1",
+  "formal_completion_sha256": "490b34d75e2f0d0fa1138337007b45a85594086366e47a0a0233d99c3d050099",
+  "seeds_main_and_cross": [
+    42,
+    2026,
+    3407
+  ],
+  "sensitivity_seed": 42,
+  "sensitivity_configs": [
+    {
+      "name": "reference",
+      "bins": 64,
+      "coordinate_k": 512,
+      "meta_c": 0.25
+    },
+    {
+      "name": "bins32",
+      "bins": 32,
+      "coordinate_k": 512,
+      "meta_c": 0.25
+    },
+    {
+      "name": "bins128",
+      "bins": 128,
+      "coordinate_k": 512,
+      "meta_c": 0.25
+    },
+    {
+      "name": "k256",
+      "bins": 64,
+      "coordinate_k": 256,
+      "meta_c": 0.25
+    },
+    {
+      "name": "k1024",
+      "bins": 64,
+      "coordinate_k": 1024,
+      "meta_c": 0.25
+    },
+    {
+      "name": "metaC010",
+      "bins": 64,
+      "coordinate_k": 512,
+      "meta_c": 0.1
+    },
+    {
+      "name": "metaC100",
+      "bins": 64,
+      "coordinate_k": 512,
+      "meta_c": 1.0
+    }
+  ],
+  "independent_final_test": false,
+  "parent_apk_identity_verified": false,
+  "python": "3.8.18",
+  "source": {
+    "supplement.py": "171bfdd16fddd5107b1b99accd33fc289646420c0a8e0b02bb633bdac226b1b3",
+    "formal_core.py": "35b87c318f53fb77efbd3d1ea974f24b206c418d717513ecf449e047e5138652",
+    "legacy_core.py": "2b72fafebddcf5556ad936eafeb40fe6eec17e15756dcf9691ff3ae76a89981e"
+  }
+}
